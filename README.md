@@ -1,102 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:05060a,50:0b1a2b,100:00c8ff&text=0xHAZIQ&fontColor=ffffff&fontSize=64&fontAlignY=42&desc=YOUR%20TITLE%20HERE&descSize=16&descAlignY=62&descColor=00c8ff" width="100%" alt="0xhaziq" />
+<img src="assets/hero.svg" width="100%" alt="HEY, I'M HAZIQ. Just a vibe coder exploring the AI universe." />
 
 <p>
-<a href="#about">ABOUT</a> &nbsp;/&nbsp;
-<a href="#expertise">EXPERTISE</a> &nbsp;/&nbsp;
-<a href="#toolkit">TOOLKIT</a> &nbsp;/&nbsp;
-<a href="#featured-work">WORK</a> &nbsp;/&nbsp;
-<a href="#activity">ACTIVITY</a> &nbsp;/&nbsp;
-<a href="#contact">CONTACT</a>
+<a href="https://haziq.xyz/"><img src="assets/btn-website.svg" height="52" alt="Explore My Website" /></a>
+<a href="https://x.com/0xhaziq"><img src="assets/btn-x.svg" height="52" alt="Follow on X" /></a>
+<a href="https://github.com/0xhaziq"><img src="assets/btn-projects.svg" height="52" alt="My Projects" /></a>
 </p>
-
-<a href="https://www.linkedin.com/in/haziq-741630337/"><img src="https://img.shields.io/badge/LINKEDIN-Haziq-00c8ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0f17" /></a>
-<a href="https://x.com/0xhaziq"><img src="https://img.shields.io/badge/X-@0xhaziq-ffffff?style=for-the-badge&logo=x&logoColor=white&labelColor=0b0f17" /></a>
-<img src="https://komarev.com/ghpvc/?username=0xhaziq&label=PROFILE%20VIEWS&color=00c8ff&style=for-the-badge&labelColor=0b0f17" />
 
 </div>
 
-<br />
+<img src="assets/sec-who.svg" width="100%" alt="Who am I?" />
 
-## About
+<img src="assets/about.svg" width="100%" alt="I'm passionate about AI and love exploring what's possible with it. From testing new AI models to finding underrated tools and experimenting with different platforms, I enjoy discovering things worth sharing. I'm a vibe coder who likes turning ideas into reality with AI." />
 
-**YOUR ONE-LINE POSITIONING STATEMENT.**
+<img src="assets/sec-into.svg" width="100%" alt="What I'm into" />
 
-Write two or three sentences here: what you do, what you are interested in, and what people can come to you for. Based in Islamabad, Pakistan.
+<img src="assets/interests.svg" width="100%" alt="AI Models, AI Tools, AI Experiments, Vibe Coding, AI Content, Free Resources" />
 
-<br />
+<img src="assets/sec-models.svg" width="100%" alt="AI model universe" />
 
-## Expertise
+<img src="assets/models.svg" width="100%" alt="Models I explore: GPT, Claude, Gemini, DeepSeek, Qwen, Kimi, GLM, MiniMax, Llama, Mistral" />
+
+<img src="assets/sec-space.svg" width="100%" alt="My digital space" />
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-**FIELD ONE**<br />
-<sub>Short description of what you do in this area.</sub>
-
-</td>
-<td width="33%" valign="top">
-
-**FIELD TWO**<br />
-<sub>Short description of what you do in this area.</sub>
-
-</td>
-<td width="33%" valign="top">
-
-**FIELD THREE**<br />
-<sub>Short description of what you do in this area.</sub>
-
-</td>
+<td width="50%"><a href="https://haziq.xyz/"><img src="assets/site-haziq.svg" width="100%" alt="Haziq.xyz, my personal website and portfolio" /></a></td>
+<td width="50%"><a href="https://freeaihub.fun/"><img src="assets/site-freeaihub.svg" width="100%" alt="FreeAIHub, a collection of AI tools, free resources and offers" /></a></td>
 </tr>
 </table>
 
-<br />
-
-## Toolkit
+<img src="assets/sec-activity.svg" width="100%" alt="GitHub activity" />
 
 <div align="center">
 
-![Tool](https://img.shields.io/badge/TOOL_ONE-0b0f17?style=for-the-badge&logoColor=00c8ff)
-![Tool](https://img.shields.io/badge/TOOL_TWO-0b0f17?style=for-the-badge&logoColor=00c8ff)
-![Tool](https://img.shields.io/badge/TOOL_THREE-0b0f17?style=for-the-badge&logoColor=00c8ff)
-![Tool](https://img.shields.io/badge/TOOL_FOUR-0b0f17?style=for-the-badge&logoColor=00c8ff)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xhaziq&bg_color=05060a&color=00e5ff&line=8b5cf6&point=ffffff&area=true&area_color=00e5ff&hide_border=true&radius=16" width="100%" alt="GitHub contribution activity graph" />
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=0xhaziq&show_icons=true&hide_border=false&border_color=1b2540&bg_color=0b0e17&title_color=00e5ff&icon_color=8b5cf6&text_color=c9d1d9&ring_color=00e5ff&border_radius=16" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xhaziq&layout=compact&hide_border=false&border_color=1b2540&bg_color=0b0e17&title_color=00e5ff&text_color=c9d1d9&border_radius=16" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=0xhaziq&hide_border=false&border_radius=16&background=0b0e17&stroke=1b2540&ring=00e5ff&fire=8b5cf6&currStreakLabel=00e5ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8a97b5&dates=8a97b5" alt="GitHub streak" />
 
 </div>
 
-<br />
-
-## Featured Work
-
-| Project | Description |
-|:--|:--|
-| [PROJECT NAME](https://github.com/0xhaziq/REPO) | One-line description |
-| [PROJECT NAME](https://github.com/0xhaziq/REPO) | One-line description |
-
-<br />
-
-## Activity
+<img src="assets/sec-connect.svg" width="100%" alt="Connect with me" />
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=0xhaziq&show_icons=true&hide_border=true&bg_color=0b0f17&title_color=00c8ff&icon_color=00c8ff&text_color=c9d1d9&ring_color=00c8ff" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xhaziq&layout=compact&hide_border=true&bg_color=0b0f17&title_color=00c8ff&text_color=c9d1d9" />
-
-<img src="https://streak-stats.demolab.com?user=0xhaziq&hide_border=true&background=0b0f17&ring=00c8ff&fire=00c8ff&currStreakLabel=00c8ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xhaziq&bg_color=0b0f17&color=00c8ff&line=00c8ff&point=ffffff&area=true&area_color=00c8ff&hide_border=true" width="100%" />
-
-</div>
+<a href="https://github.com/0xhaziq"><img src="assets/connect-github.svg" width="32%" alt="GitHub: 0xhaziq" /></a>
+<a href="https://x.com/0xhaziq"><img src="assets/connect-x.svg" width="32%" alt="X: @0xhaziq" /></a>
+<a href="https://haziq.xyz/"><img src="assets/connect-web.svg" width="32%" alt="Website: haziq.xyz" /></a>
 
 <br />
 
-## Contact
-
-<div align="center">
-
-[LinkedIn](https://www.linkedin.com/in/haziq-741630337/) &nbsp;/&nbsp; [X](https://x.com/0xhaziq)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:05060a,50:0b1a2b,100:00c8ff&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="Exploring AI. Discovering tools. Sharing what matters." />
 
 </div>
