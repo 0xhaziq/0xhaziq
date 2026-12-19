@@ -14,65 +14,69 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:ffffff,100:000000" width="100%" alt="" />
 
-## Who am I?
+<h2 align="center">Who am I?</h2>
 
-- Passionate about AI, and always exploring what's possible with it
-- Testing new AI models as they release
-- Finding underrated tools that are worth sharing
-- Experimenting with different platforms
-- Discovering things worth sharing with the community
-- A vibe coder turning ideas into reality with AI
+- Obsessed with AI and seeing how far it can go
+- Trying new models the week they drop
+- Digging up underrated tools before everyone else
+- Testing platforms to find out what's actually good
+- Sharing what works and skipping what doesn't
+- Vibe coder: I bring the idea, AI helps me build it
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:ffffff,100:000000" width="100%" alt="" />
 
-## What I'm into
+<h2 align="center">What I'm into</h2>
+
+<div align="center">
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-### AI Models
-Exploring new and open-source language models.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/AI%20MODELS-ffffff?style=flat-square&labelColor=ffffff&color=ffffff" alt="AI Models" />
+<br /><br />
+<sub>Exploring new and open-source<br />language models</sub>
+<br /><br />
 </td>
-<td width="33%" valign="top">
-
-### AI Tools
-Finding useful tools for everyday tasks.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/AI%20TOOLS-ffffff?style=flat-square&labelColor=ffffff&color=ffffff" alt="AI Tools" />
+<br /><br />
+<sub>Finding useful tools<br />for everyday tasks</sub>
+<br /><br />
 </td>
-<td width="33%" valign="top">
-
-### AI Experiments
-Testing platforms, models and new releases.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/AI%20EXPERIMENTS-ffffff?style=flat-square&labelColor=ffffff&color=ffffff" alt="AI Experiments" />
+<br /><br />
+<sub>Testing platforms, models<br />and new releases</sub>
+<br /><br />
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-
-### Vibe Coding
-Building and experimenting with AI assistance.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/VIBE%20CODING-ffffff?style=flat-square&labelColor=ffffff&color=ffffff" alt="Vibe Coding" />
+<br /><br />
+<sub>Building and experimenting<br />with AI assistance</sub>
+<br /><br />
 </td>
-<td width="33%" valign="top">
-
-### AI Content
-Sharing useful discoveries with the community.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/AI%20CONTENT-ffffff?style=flat-square&labelColor=ffffff&color=ffffff" alt="AI Content" />
+<br /><br />
+<sub>Sharing useful discoveries<br />with the community</sub>
+<br /><br />
 </td>
-<td width="33%" valign="top">
-
-### Free Resources
-Helping people discover accessible AI tools.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/FREE%20RESOURCES-ffffff?style=flat-square&labelColor=ffffff&color=ffffff" alt="Free Resources" />
+<br /><br />
+<sub>Helping people discover<br />accessible AI tools</sub>
+<br /><br />
 </td>
 </tr>
 </table>
 
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:ffffff,100:000000" width="100%" alt="" />
 
-## AI Model Universe
+<h2 align="center">Vibe Coder</h2>
 
 <div align="center">
 
@@ -123,25 +127,23 @@ Helping people discover accessible AI tools.
 </tr>
 </table>
 
-<sub>Models I explore. I did not build or own them.</sub>
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:ffffff,100:000000" width="100%" alt="" />
 
-## My Portfolio
+<h2 align="center">Portfolio</h2>
 
 <div align="center">
 
 <a href="https://haziq.xyz/"><img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-ffffff?style=for-the-badge&logo=safari&logoColor=000000" alt="Visit my portfolio" /></a>
 
-<sub>My personal website and portfolio.</sub>
+<sub>My personal website and portfolio</sub>
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:ffffff,100:000000" width="100%" alt="" />
 
-## GitHub Activity
+<h2 align="center">GitHub Activity</h2>
 
 <div align="center">
 
@@ -156,7 +158,7 @@ Helping people discover accessible AI tools.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:000000,50:ffffff,100:000000" width="100%" alt="" />
 
-## Connect with me
+<h2 align="center">Connect with me</h2>
 
 <div align="center">
 
